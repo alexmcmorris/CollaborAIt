@@ -9,10 +9,17 @@ pnpm-lock.yaml
 dist/
 build/
 
-# Env
+# Environment
 .env
 .env.local
+
+# TypeScript
+*.tsbuildinfo
 
 # Editor
 .vscode/
 .DS_Store
+
+# Logs
+logs/
+.log
