@@ -1,0 +1,32 @@
+{
+  "name": "collaborait",
+  "version": "0.1.0",
+  "description": "Multi-agent collaboration system",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "startd": "node scripts/start.js --debug",
+    "build": "tsc",
+    "serve": "node dist/main.js",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.57.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "overrides": {
+    "minimatch": "10.2.1"
+  }
+}
